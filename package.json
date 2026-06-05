@@ -4,6 +4,9 @@
   "version": "1.0.0",
   "type": "module",
   "description": "Modern task manager with projects, voice input, themes and offline persistence.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
